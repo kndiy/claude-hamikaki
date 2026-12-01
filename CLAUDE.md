@@ -114,3 +114,13 @@ These are the tools Claude Code relies on. Any `CLAUDE.md` in the tree (root, su
 | Git | `git --version` | recommended | `brew install git` | - |
 | Python | `python3 --version` | recommended | `brew install python` | - |
 <!-- launcher:tools:macos:end -->
+
+## 7. Writing style
+
+- **Use the direct word, even when it repeats.** Repeating a noun is fine; do not swap it for a pronoun or a synonym when
+  that makes the reader work out what is meant. Write "which both have a description", not "which both have one".
+  (Khiem, 2026-11-28.)
+- Applies to chat replies, notes, Jira drafts and code comments alike.
+- **Bullet points need no subject.** Drop a leading "I" or "we" ("Switched on the flag", not "I switched on the flag").
+  Keep the full direct word for the object. Greetings, closings and requests to a person stay full sentences.
+  (Khiem, 2026-11-28.)
